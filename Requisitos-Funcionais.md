@@ -28,8 +28,8 @@ Critério 1: Para que um livro seja emprestado é necessário que sejam informad
 Critério 2: Cada usuários só pode ter no máximo 3 livros emprestados ao mesmo tempo
 
 ### Estória 5 - Consulta ao Acervo
-Com um [Usuário da biblioteca]  
-Eu preciso [Acessar o material da biblioteca]  
-Para que eu possa [Consultar os materiais acervo]  
+Com um [Gestor da biblioteca, funcionário, aluno]  
+Eu preciso [Garantir que o acervo seja consultado]  
+Para que eu possa [Verificar a disponibilidade do livro]  
 **Critérios de aceitação**  
-Critério 1: Para que o acervo seja consultado é necessário que sejam informador: código do item do acervo
+Critério 1: Para que o acervo seja consultado é necessário que sejam informador: dados da consulta
